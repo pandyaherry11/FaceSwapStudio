@@ -1,0 +1,5 @@
+keystore.properties
+.gradle/
+build/
+local.properties
+.idea/
